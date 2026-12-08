@@ -289,27 +289,14 @@
       "last_seen": "2026-12-08T16:57:15Z"
     }
   },
-  "pending": [
-    {
-      "event_id": "0a5cd20c19bad4cb0ca2238a",
-      "kind": "new",
-      "product": {
-        "id": "8935802",
-        "name": "Pokémon - Cartas TCG - Chaos Rising Elite Trainer Box",
-        "price": 69.99,
-        "url": "https://www.continente.pt/produto/pokemon---cartas-tcg---chaos-rising-elite-trainer-box-8935802.html",
-        "in_stock": false
-      },
-      "detected_at": "2026-12-08T16:57:15Z"
-    }
-  ],
+  "pending": [],
   "initialized": true,
   "last_success": "2026-12-08T16:57:15Z",
   "last_count": 30,
   "last_pages": 4,
   "product_scope": "pokemon-cartas-tcg-v1",
   "delivery_day": "2026-12-08",
-  "deliveries_today": 2,
+  "deliveries_today": 3,
   "cloud_consecutive_errors": 0,
   "cloud_last_error_at": "2026-12-02T21:07:26Z",
   "cloud_last_error_notice": 1796245646.7846682

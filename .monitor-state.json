@@ -309,18 +309,6 @@
   },
   "pending": [
     {
-      "event_id": "b96404c52def4085549d55e8",
-      "kind": "new",
-      "product": {
-        "id": "9002159",
-        "name": "Pokémon - Cartas TCG: Mini Latas 30 Anos",
-        "price": 16.99,
-        "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-mini-latas-30-anos-9002159.html",
-        "in_stock": true
-      },
-      "detected_at": "2026-12-12T04:31:39Z"
-    },
-    {
       "event_id": "66461ebdfe42a300c77b6531",
       "kind": "new",
       "product": {
@@ -338,8 +326,8 @@
   "last_count": 32,
   "last_pages": 4,
   "product_scope": "pokemon-cartas-tcg-v1",
-  "delivery_day": "2026-12-09",
-  "deliveries_today": 0,
+  "delivery_day": "2026-12-12",
+  "deliveries_today": 1,
   "cloud_consecutive_errors": 0,
   "cloud_last_error_at": "2026-12-09T02:28:31Z",
   "cloud_last_error_notice": 1796245646.7846682

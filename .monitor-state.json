@@ -313,9 +313,9 @@
   "last_count": 34,
   "last_pages": 4,
   "product_scope": "pokemon-cartas-tcg-v1",
-  "delivery_day": "2026-12-12",
-  "deliveries_today": 2,
-  "cloud_consecutive_errors": 1,
+  "delivery_day": "2026-12-17",
+  "deliveries_today": 0,
+  "cloud_consecutive_errors": 0,
   "cloud_last_error_at": "2026-12-17T20:44:00Z",
   "cloud_last_error_notice": 1796245646.7846682
 }
